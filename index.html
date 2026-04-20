@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zadanie 24</title>
+    <style>
+        body { 
+            font-family:Arial, sans-serif; 
+            padding:20px; 
+        }
+        section { 
+            border-bottom:1px solid #cccc; 
+            padding:10px 0; 
+        }
+        .wynik { 
+            font-weight:bold; 
+            color:rgb(131, 56, 112); 
+        }
+        input { 
+            width:50px; 
+        }
+    </style>
+</head>
+<body onload="wykonajWszystko()">
+    <h1>Zadanie 24 - pętle w JavaScript</h1>
+
+    <section>1. Skrypt wyświetlający na ekranie 10 kolejnych liczb całkowitych począwszy od 1: 
+        <div id="zadanie1" class="wynik"></div>
+    </section>
+
+    <section>2. Skrypt wyświetlający na ekranie 10 kolejnych liczb całkowitych począwszy od 10 w kolejności malejącej: 
+        <div id="zadanie2" class="wynik"></div>
+    </section>
+
+    <section>3. Skrypt obliczający i wyświetlający na ekranie sumę kolejnych 10 liczb całkowitych począwszy od 1: 
+        <div id="zadanie3" class="wynik"></div>
+    </section>
+
+    <section>4. Skrypt wyświetlający na ekranie 10 kolejnych parzystych liczb całkowitych począwszy od 2: 
+        <div id="zadanie4" class="wynik"></div>
+    </section>
+
+    <section>5-6. Skrypt obliczający jaką kwotę zgromadzi pracownik, który przez X miesięcy odkłada co miesiąc Y zł, a w każdym miesiącu z całej odłożonej na tą chwilę kwoty uzyskuje 8% odsetek: 
+        <div id="zadanie5-6" class="wynik"></div>
+    </section>
+
+    <section>7. Skrypt obliczający sumę elementów ciągu arytmetycznego, składającego się ze 100 elementów, z których każdy kolejny jest większy od poprzedniego o 10, a pierwszy element wynosi 5: 
+        <div id="zadanie7" class="wynik"></div>
+    </section>
+
+    <section>8. Skrypt obliczający ilość cegieł w piramidzie o podstawie 10 x 10 cegieł: 
+        <div id="zadanie8" class="wynik"></div>
+    </section>
+
+    <section>9/10. Skrypt obliczający ilość cegieł w ścianie o podstawie X cegieł, wysokości Y rzędów cegieł, gdzie każdy kolejny stawiany rząd cegieł jest o Z cegieł krótszy od poprzedniego (niższego). Drugi skrypt obliczający wagę ściany z 9 zadania, przy założeniu, że jedna cegła waży K kilogramów: 
+        <div id="zadanie9-10" class="wynik"></div>
+    </section>
+
+    <section>11. Skrypt symulujący działanie prostego kalkulatora: 
+        <div id="zadanie11" class="wynik"></div>
+    </section>
+
+    <section>12. Skrypt wyświetlający na ekran ciąg arytmetyczny składający się z N elementów, gdzie pierwszy element ma wartość X, a różnica pomiędzy kolejnymi elementami ciągu wynosi Y: 
+        <div id="zadanie12" class="wynik"></div>
+    </section>
+
+    <section>
+        13. Skrypt obliczający sumę dwóch liczb podanych przez użytkownika. Algorytm ma działać tak długo, aż suma podanych liczb będzie wynosiła 0:
+        <input type="number" id="liczba1" value="0"> + 
+        <input type="number" id="liczba2" value="0"> 
+        <button id="btn13" onclick="zadanie13()">Dodaj</button>
+        <div id="zadanie13" class="wynik"></div>
+    </section>
+
+    <section>14. Skrypt obliczający silnię wprowadzonej przez użytkownika liczby: 
+        <div id="zadanie14" class="wynik"></div>
+    </section>
+
+    <section>15. Skrypt wypisujący na ekran ciąg n liczb, z których każda kolejna jest kwadratem poprzedniej liczby z ciągu. Wartość pierwszej liczby podaje użytkownik: 
+        <div id="zadanie15" class="wynik"></div>
+    </section>
+
+    <section>16. Skrypt obliczający sumę oraz średnią z 10 losowych liczb z przedziału [50,100]: 
+        <div id="zadanie16" class="wynik"></div>
+    </section>
+<script src = "script.js"></script>
+</body>
+</html>
